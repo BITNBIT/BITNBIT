@@ -7,6 +7,8 @@ niente cloud, niente abbonamenti, spesso niente installazione (**portatili**: vi
 
 ## Progetti
 
+<a href="https://github.com/BITNBIT/bitnbit-chatexport"><img src="img/bitnbit-chatexport.svg" width="520" alt="BitNBit ChatExport - converti chat esportate da WhatsApp"></a>
+
 ### [BitNBit ChatExport](https://github.com/BITNBIT/bitnbit-chatexport) ? converti le chat esportate da WhatsApp in PDF, Markdown, CSV, TSV o JSON
 Archivio personale per leggere e conservare la cronologia delle conversazioni. App desktop per Windows e macOS, interfaccia in italiano, inglese e francese; elaborazione locale.
 [Scarica la versione 1.0](https://github.com/BITNBIT/bitnbit-chatexport/releases/tag/v1.0.0) ? `WhatsApp` `chat export` `PDF` `Markdown` `Windows` `macOS`
