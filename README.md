@@ -7,6 +7,10 @@ niente cloud, niente abbonamenti, spesso niente installazione (**portatili**: vi
 
 ## Progetti
 
+### [BitNBit ChatExport](https://github.com/BITNBIT/bitnbit-chatexport) ? converti le chat esportate da WhatsApp in PDF, Markdown, CSV, TSV o JSON
+Archivio personale per leggere e conservare la cronologia delle conversazioni. App desktop per Windows e macOS, interfaccia in italiano, inglese e francese; elaborazione locale.
+[Scarica la versione 1.0](https://github.com/BITNBIT/bitnbit-chatexport/releases/tag/v1.0.0) ? `WhatsApp` `chat export` `PDF` `Markdown` `Windows` `macOS`
+
 <a href="https://github.com/BITNBIT/qwen-phonehome-shield"><img src="img/qwen-phonehome-shield.png" width="520" alt="qwen-phonehome-shield"></a>
 
 ### 🛡️ [Qwen Phone-Home Shield](https://github.com/BITNBIT/qwen-phonehome-shield) — la tua AI locale non esce senza il tuo sì · *portatile*
