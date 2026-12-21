@@ -7,11 +7,18 @@ niente cloud, niente abbonamenti, spesso niente installazione (**portatili**: vi
 
 ## Progetti
 
+<a href="https://github.com/BITNBIT/radarwp"><img src="img/radarwp.png" width="520" alt="RadarWP - controllo PHP2Shell e phpAfterShell per WordPress"></a>
+
+### 🛡️ [RadarWP](https://github.com/BITNBIT/radarwp) — il tuo sito WordPress è esposto a PHP2Shell e phpAfterShell? · *nuovo*
+Semaforo in un clic, **messaggio pronto per l'hosting** con la versione di PHP da chiedere, controllo dei **segni di intrusione**
+(webshell, amministratori falsi, file modificati). Plugin WordPress, sonda per siti PHP e programma per agenzie. **Si aggiorna da solo** ogni giorno da php.net.
+`PHP2Shell` `CVE-2026-109618` `WordPress` `PHP` · [Scarica il plugin](https://github.com/BITNBIT/radarwp/releases/latest/download/radarwp.zip)
+
 <a href="https://github.com/BITNBIT/bitnbit-chatexport"><img src="img/bitnbit-chatexport.svg" width="520" alt="BitNBit ChatExport - converti chat esportate da WhatsApp"></a>
 
-### [BitNBit ChatExport](https://github.com/BITNBIT/bitnbit-chatexport) ? converti le chat esportate da WhatsApp in PDF, Markdown, CSV, TSV o JSON
+### [BitNBit ChatExport](https://github.com/BITNBIT/bitnbit-chatexport) — converti le chat esportate da WhatsApp in PDF, Markdown, CSV, TSV o JSON
 Archivio personale per leggere e conservare la cronologia delle conversazioni. App desktop per Windows e macOS, interfaccia in italiano, inglese e francese; elaborazione locale.
-[Scarica la versione 1.0](https://github.com/BITNBIT/bitnbit-chatexport/releases/tag/v1.0.0) ? `WhatsApp` `chat export` `PDF` `Markdown` `Windows` `macOS`
+[Scarica la versione 1.0](https://github.com/BITNBIT/bitnbit-chatexport/releases/tag/v1.0.0) · `WhatsApp` `chat export` `PDF` `Markdown` `Windows` `macOS`
 
 <a href="https://github.com/BITNBIT/qwen-phonehome-shield"><img src="img/qwen-phonehome-shield.png" width="520" alt="qwen-phonehome-shield"></a>
 
@@ -52,7 +59,7 @@ e pubblica la [dashboard](https://bitnbit.github.io/Pronostic-python/) con la ve
 
 ---
 
-*Free, open-source Windows tools in Italian that run locally: a guard that stops local AI from going online without your OK (Qwen Phone-Home Shield), a private AI proofreader (Correttore IT),
+*Free, open-source tools in Italian that run locally: a PHP2Shell / phpAfterShell checker for WordPress sites (RadarWP), a guard that stops local AI from going online without your OK (Qwen Phone-Home Shield), a private AI proofreader (Correttore IT),
 a toner-saving document cleaner (AI Toner Saver) and a Serie A / Serie B statistics model (TITAN).*
 
 Se un programma ti è utile, lascia una ⭐ al progetto: aiuta altre persone a trovarlo.
