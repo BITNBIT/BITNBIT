@@ -10,7 +10,7 @@ niente cloud, niente abbonamenti, spesso niente installazione (**portatili**: vi
 <a href="https://github.com/BITNBIT/radarwp"><img src="img/radarwp.png" width="520" alt="RadarWP - controllo PHP2Shell e phpAfterShell per WordPress"></a>
 
 ### 🛡️ [RadarWP](https://github.com/BITNBIT/radarwp) — il tuo sito WordPress è esposto a PHP2Shell e phpAfterShell? · *nuovo*
-Semaforo in un clic, **messaggio pronto per l'hosting** con la versione di PHP da chiedere, controllo dei **segni di intrusione**
+Semaforo in un clic, **richiesta automatica all'hosting** (con sollecito), **cambio PHP in un clic su cPanel** con ripristino se qualcosa va storto, controllo dei **segni di intrusione**
 (webshell, amministratori falsi, file modificati). Plugin WordPress, sonda per siti PHP e programma per agenzie. **Si aggiorna da solo** ogni giorno da php.net.
 `PHP2Shell` `CVE-2026-109618` `WordPress` `PHP` · [Scarica il plugin](https://github.com/BITNBIT/radarwp/releases/latest/download/radarwp.zip)
 
@@ -18,7 +18,7 @@ Semaforo in un clic, **messaggio pronto per l'hosting** con la versione di PHP d
 
 ### [BitNBit ChatExport](https://github.com/BITNBIT/bitnbit-chatexport) — converti le chat esportate da WhatsApp in PDF, Markdown, CSV, TSV o JSON
 Archivio personale per leggere e conservare la cronologia delle conversazioni. App desktop per Windows e macOS, interfaccia in italiano, inglese e francese; elaborazione locale.
-[Scarica la versione 1.0](https://github.com/BITNBIT/bitnbit-chatexport/releases/tag/v1.0.0) · `WhatsApp` `chat export` `PDF` `Markdown` `Windows` `macOS`
+[Scarica](https://github.com/BITNBIT/bitnbit-chatexport/releases/latest) · `WhatsApp` `chat export` `PDF` `Markdown` `Windows` `macOS`
 
 <a href="https://github.com/BITNBIT/qwen-phonehome-shield"><img src="img/qwen-phonehome-shield.png" width="520" alt="qwen-phonehome-shield"></a>
 
@@ -38,7 +38,8 @@ L'AI (llama.cpp + Qwen3.5) gira sul PC: **il testo non esce mai dal computer**.
 
 <a href="https://github.com/BITNBIT/ai-toner-saver"><img src="img/ai-toner-saver.png" width="520" alt="ai-toner-saver"></a>
 
-### 🖨️ [AI Toner Saver](https://github.com/BITNBIT/ai-toner-saver) — stampa documenti consumando meno toner · *portatile*
+### 🖨️ [AI Toner Saver](https://github.com/BITNBIT/ai-toner-saver) — la stampante del PC che risparmia toner · *portatile*
+**Diventa una stampante di Windows**: ogni programma stampa lì, tu decidi quale stampante vera usare, copie, fronte/retro, code di stampa, senza il programmino del produttore.
 Pulisce PDF e foto del telefono per la stampa in bianco e nero: **scontorno automatico** del foglio,
 fondo grigio rimosso, **carta d'identità e patente a grandezza reale** fronte/retro su un foglio, cartella automatica, **composizione libera del foglio**, formati scontrino/tessera/A6/A5.
 `Python` `OpenCV` `PySide6` · [Scarica](https://github.com/BITNBIT/ai-toner-saver/releases/latest)
